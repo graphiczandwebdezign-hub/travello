@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Travello — Get a free quote for your travel website. Multi-step enquiry form, WhatsApp contact, and answers to common questions.">
+    <title>Contact Us — TRAVELLO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="loader" id="loader"><div class="loader-content"><div class="loader-logo">TRAVELL<span>O</span></div><div class="loader-bar"></div></div></div>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">TRAVELL<span>O</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">START YOUR PROJECT</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>LET'S PLAN YOUR DIGITAL JOURNEY</h1>
+            <p>Tell us about your travel business and we'll show you what your website could become. Get a free quote today.</p>
+            <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></div>
+        </div>
+    </section>
+
+    <!-- Enquiry Form -->
+    <section class="enquiry-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag" style="background: rgba(255,255,255,0.1); color: var(--golden-yellow);">Get Started</div>
+                <h2>LET'S PLAN YOUR NEXT DIGITAL JOURNEY.</h2>
+                <p>Tell us about your travel business and we'll show you what's possible.</p>
+            </div>
+            <div class="enquiry-form-container animate-on-scroll">
+                <div class="form-steps">
+                    <div class="form-step-indicator active" data-step="1"></div>
+                    <div class="form-step-indicator" data-step="2"></div>
+                    <div class="form-step-indicator" data-step="3"></div>
+                </div>
+                <form id="enquiryForm">
+                    <div class="form-step active" data-step="1">
+                        <h3>What type of travel business do you operate?</h3>
+                        <div class="form-options" id="businessType">
+                            <div class="form-option" data-value="Travel Agency">Travel Agency</div>
+                            <div class="form-option" data-value="Tour Operator">Tour Operator</div>
+                            <div class="form-option" data-value="Safari Company">Safari Company</div>
+                            <div class="form-option" data-value="Hotel/Lodge">Hotel/Lodge</div>
+                            <div class="form-option" data-value="Adventure Company">Adventure Company</div>
+                            <div class="form-option" data-value="Other">Other</div>
+                        </div>
+                        <div class="form-nav">
+                            <div></div>
+                            <button type="button" class="form-btn-next" id="step1Next">NEXT <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="form-step" data-step="2">
+                        <h3>What do you need?</h3>
+                        <div class="form-options" id="serviceNeed">
+                            <div class="form-option" data-value="New Website">New Website</div>
+                            <div class="form-option" data-value="Website Redesign">Website Redesign</div>
+                            <div class="form-option" data-value="Booking System">Booking System</div>
+                            <div class="form-option" data-value="SEO">SEO</div>
+                            <div class="form-option" data-value="Website + Booking">Website + Booking</div>
+                            <div class="form-option" data-value="Custom Platform">Custom Platform</div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="form-btn-back" id="step2Back"><i class="fas fa-arrow-left"></i> BACK</button>
+                            <button type="button" class="form-btn-next" id="step2Next">NEXT <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="form-step" data-step="3">
+                        <h3>Tell us about your project</h3>
+                        <input type="text" class="form-input" placeholder="Your Name *" name="name" required>
+                        <input type="text" class="form-input" placeholder="Company Name" name="company">
+                        <input type="email" class="form-input" placeholder="Email Address *" name="email" required>
+                        <input type="tel" class="form-input" placeholder="Phone Number" name="phone">
+                        <textarea class="form-input" placeholder="Tell us about your project..." name="message"></textarea>
+                        <div class="form-nav">
+                            <button type="button" class="form-btn-back" id="step3Back"><i class="fas fa-arrow-left"></i> BACK</button>
+                            <button type="submit" class="form-btn-next">SEND MY ENQUIRY <i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Contact Info Cards -->
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 64px;">
+                <div class="animate-on-scroll" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-lg); padding: 32px; text-align: center;">
+                    <div style="width: 56px; height: 56px; background: rgba(251, 191, 36, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;"><i class="fas fa-envelope" style="color: var(--golden-yellow); font-size: 1.3rem;"></i></div>
+                    <h3 style="color: var(--white); font-size: 1rem; margin-bottom: 8px;">Email Us</h3>
+                    <a href="mailto:graphiczandwebdezign@gmail.com" style="color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.9rem;">graphiczandwebdezign@gmail.com</a>
+                </div>
+                <div class="animate-on-scroll" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-lg); padding: 32px; text-align: center;">
+                    <div style="width: 56px; height: 56px; background: rgba(37, 211, 102, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;"><i class="fab fa-whatsapp" style="color: #25d366; font-size: 1.3rem;"></i></div>
+                    <h3 style="color: var(--white); font-size: 1rem; margin-bottom: 8px;">WhatsApp</h3>
+                    <a href="https://wa.me/27780650069?text=Hi%20Travello%2C%20I%27d%20like%20to%20discuss%20a%20travel%20website%20for%20my%20business." target="_blank" style="color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.9rem;">078 065 0069</a>
+                </div>
+                <div class="animate-on-scroll" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-lg); padding: 32px; text-align: center;">
+                    <div style="width: 56px; height: 56px; background: rgba(37, 99, 235, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;"><i class="fas fa-phone" style="color: var(--ocean-blue); font-size: 1.3rem;"></i></div>
+                    <h3 style="color: var(--white); font-size: 1rem; margin-bottom: 8px;">Call Us</h3>
+                    <a href="tel:0780650069" style="color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.9rem;">078 065 0069</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Calendar Demo -->
+    <section class="calendar-section">
+        <div class="container">
+            <div class="calendar-container">
+                <div class="animate-on-scroll">
+                    <div class="section-tag">Booking Demo</div>
+                    <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--navy); margin-bottom: 20px;">SEE OUR BOOKING SYSTEM IN ACTION.</h2>
+                    <p style="font-size: 1.05rem; color: var(--grey); margin-bottom: 32px; line-height: 1.8;">This interactive calendar demonstrates what we build for our clients. Click on any available date to see a booking enquiry form.</p>
+                </div>
+                <div class="animate-on-scroll">
+                    <div class="calendar-widget">
+                        <div class="calendar-header">
+                            <h3 id="calendarMonth">March 2027</h3>
+                            <div class="calendar-nav">
+                                <button id="calPrev"><i class="fas fa-chevron-left"></i></button>
+                                <button id="calNext"><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="calendar-grid-days" id="calendarGrid">
+                            <div class="calendar-day-label">Mo</div>
+                            <div class="calendar-day-label">Tu</div>
+                            <div class="calendar-day-label">We</div>
+                            <div class="calendar-day-label">Th</div>
+                            <div class="calendar-day-label">Fr</div>
+                            <div class="calendar-day-label">Sa</div>
+                            <div class="calendar-day-label">Su</div>
+                        </div>
+                        <div class="calendar-legend">
+                            <div class="legend-item"><div class="legend-dot" style="background: #22c55e;"></div> Available</div>
+                            <div class="legend-item"><div class="legend-dot" style="background: var(--golden-yellow);"></div> Limited</div>
+                            <div class="legend-item"><div class="legend-dot" style="background: #d1d5db;"></div> Fully Booked</div>
+                        </div>
+                        <div class="calendar-booking-info" id="bookingInfo">
+                            <div class="booking-info-title">Safari Experience</div>
+                            <div class="booking-info-grid">
+                                <div class="booking-info-item"><label>Departure</label><span>09:00 AM</span></div>
+                                <div class="booking-info-item"><label>Duration</label><span>3 Days</span></div>
+                                <div class="booking-info-item"><label>Guests</label><span>2 Adults</span></div>
+                                <div class="booking-info-item"><label>Price</label><span>R9,990</span></div>
+                            </div>
+                            <button class="booking-enquiry-btn">SEND BOOKING ENQUIRY</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag">FAQ</div>
+                <h2>FREQUENTLY ASKED QUESTIONS</h2>
+                <p>Answers to common questions from travel businesses considering a new website.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>How long does a travel website take to build?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Most travel websites take between 4-8 weeks depending on complexity. A simple 5-page starter website can be ready in 3-4 weeks, while a full booking platform with calendars and tour management may take 8-12 weeks. We'll give you a clear timeline during our planning phase.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Can you integrate booking calendars?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Yes! We specialize in building interactive booking calendars that show availability, dates, pricing and allow customers to send booking enquiries directly. These can be customized for tours, safaris, hotel rooms, events and experiences.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Can customers enquire through WhatsApp?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Absolutely. We integrate WhatsApp buttons throughout your website so visitors can instantly start a conversation with your team. Messages can be pre-filled with relevant details like tour name or dates for faster responses.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Can we manage our own tours and packages?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Yes. With our Travel Pro and Enterprise packages, you get an easy-to-use content management system where you can add, edit and remove tours, update pricing, manage availability and create new packages — all without needing technical knowledge.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Can you build event pages for our travel experiences?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Yes! We can create dedicated event pages for festivals, excursions, wine tours, adventure activities and special experiences. Each event can include dates, locations, pricing, availability and enquiry forms.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Will the website work perfectly on mobile?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Every website we build is mobile-first. We design for mobile screens first, then scale up to desktop. Since most travellers research and book from their phones, your website will look and perform beautifully on every device.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Can you help with SEO to get found on Google?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">SEO is built into every website we create. We optimize page structure, headings, meta descriptions, images and content for travel-related search terms. Our Pro and Enterprise packages include advanced SEO strategies.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Can you redesign our existing travel website?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Yes, we frequently redesign existing travel websites. We'll audit your current site, identify what's working and what's not, then create a modern, high-converting replacement. We ensure all existing content, SEO value and URLs are properly migrated.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>What does a travel website cost?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Pricing depends on the scope of your project. Our Starter package is ideal for smaller businesses, while Travel Pro covers most growing companies. Enterprise is for businesses with complex needs. Contact us for a detailed quote tailored to your specific requirements — we'll always be transparent about costs.</div></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question"><h3>Do you offer ongoing support after launch?</h3><div class="faq-toggle"><i class="fas fa-plus"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-inner">Yes! All packages include a support period after launch (1 month for Starter, 3 months for Pro, lifetime for Enterprise). We also offer ongoing maintenance and improvement packages for businesses that want continuous support and updates.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="final-cta">
+        <div class="container animate-on-scroll">
+            <h2>YOUR NEXT JOURNEY STARTS HERE.</h2>
+            <p>Let's build a travel website that inspires people to explore, enquire and book.</p>
+            <div class="final-cta-buttons">
+                <a href="contact.html" class="btn-primary">START YOUR PROJECT <i class="fas fa-arrow-right"></i></a>
+                <a href="https://wa.me/27780650069?text=Hi%20Travello%2C%20I%27d%20like%20to%20discuss%20a%20travel%20website%20for%20my%20business." class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> CHAT ON WHATSAPP</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><h3>TRAVELL<span>O</span></h3><p>Websites That Take Your Travel Business Further.</p>
+                    <div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a></div>
+                </div>
+                <div class="footer-col"><h4>Navigation</h4><ul>
+                    <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="packages.html">Packages</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+                </ul></div>
+                <div class="footer-col"><h4>Services</h4><ul>
+                    <li><a href="services.html">Travel Website Design</a></li><li><a href="services.html">Booking Systems</a></li><li><a href="services.html">SEO</a></li>
+                </ul></div>
+                <div class="footer-col"><h4>Contact</h4><ul>
+                    <li><a href="mailto:graphiczandwebdezign@gmail.com">graphiczandwebdezign@gmail.com</a></li><li><a href="tel:0780650069">078 065 0069</a></li>
+                </ul>
+                <div style="margin-top: 20px;"><a href="contact.html" class="btn-primary" style="padding: 12px 24px; font-size: 0.82rem;">START YOUR PROJECT</a></div></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Travello. All rights reserved.</p><p>Designed with ❤️ for the travel industry</p></div>
+        </div>
+    </footer>
+
+    <div class="whatsapp-float">
+        <a href="https://wa.me/27780650069?text=Hi%20Travello%2C%20I%27d%20like%20to%20discuss%20a%20travel%20website%20for%20my%20business." class="whatsapp-float-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <div class="whatsapp-float-tooltip">Chat with Travello</div>
+    </div>
+
+    <div class="cta-popup" id="ctaPopup">
+        <button class="cta-popup-close" id="ctaPopupClose"><i class="fas fa-times"></i></button>
+        <h3>READY TO TAKE YOUR TRAVEL BUSINESS ONLINE?</h3>
+        <p>Tell us about your travel business and we'll show you what your website could become.</p>
+        <div class="cta-popup-buttons">
+            <a href="contact.html" class="cta-popup-btn primary">GET A FREE QUOTE</a>
+            <a href="#" class="cta-popup-btn secondary" id="ctaPopupDismiss">NOT NOW</a>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
