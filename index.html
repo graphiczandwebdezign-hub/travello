@@ -398,6 +398,270 @@
         </div>
     </section>
 
+    <!-- TOUREX-INSPIRED DEMO SECTIONS -->
+    
+    <!-- Demo 1: Beach Destination with Booking Form -->
+    <section style="position: relative; padding: 0; min-height: 600px; display: flex; align-items: center; overflow: hidden;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('images/beach-destination.jpg') center/cover no-repeat; z-index: 1;"></div>
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(10,22,40,0.7), rgba(10,22,40,0.4)); z-index: 2;"></div>
+        <div class="container animate-on-scroll" style="position: relative; z-index: 3; padding: 80px 24px;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                <div style="color: var(--white);">
+                    <div style="font-size: 0.85rem; font-weight: 600; color: var(--golden-yellow); margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.1em;">Featured Destination</div>
+                    <h2 style="font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: 20px; font-weight: 900; line-height: 1.1;">Maldives Island</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 32px; line-height: 1.8; opacity: 0.95;">Let's Discover The World With Our Excellent Eyes. Experience luxury overwater bungalows and crystal-clear turquoise waters.</p>
+                    <div style="display: flex; gap: 16px; align-items: center;">
+                        <div style="font-size: 2rem; font-weight: 900; color: var(--golden-yellow);">R12,500</div>
+                        <div style="font-size: 0.9rem; opacity: 0.8;">per person</div>
+                    </div>
+                </div>
+                <div style="background: var(--white); border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-xl);">
+                    <h3 style="font-size: 1.3rem; color: var(--navy); margin-bottom: 20px;">Book Your Experience</h3>
+                    <div style="margin-bottom: 16px;">
+                        <label style="display: block; font-size: 0.78rem; font-weight: 600; color: var(--grey); margin-bottom: 8px; text-transform: uppercase;">Destination</label>
+                        <input type="text" placeholder="Where do you want to go?" style="width: 100%; padding: 12px 16px; border: 1px solid var(--light-grey); border-radius: var(--radius-sm); font-size: 0.9rem; font-family: 'Inter', sans-serif;">
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px;">
+                        <div>
+                            <label style="display: block; font-size: 0.78rem; font-weight: 600; color: var(--grey); margin-bottom: 8px; text-transform: uppercase;">Check In</label>
+                            <input type="date" style="width: 100%; padding: 12px 16px; border: 1px solid var(--light-grey); border-radius: var(--radius-sm); font-size: 0.9rem; font-family: 'Inter', sans-serif;">
+                        </div>
+                        <div>
+                            <label style="display: block; font-size: 0.78rem; font-weight: 600; color: var(--grey); margin-bottom: 8px; text-transform: uppercase;">Check Out</label>
+                            <input type="date" style="width: 100%; padding: 12px 16px; border: 1px solid var(--light-grey); border-radius: var(--radius-sm); font-size: 0.9rem; font-family: 'Inter', sans-serif;">
+                        </div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px;">
+                        <div>
+                            <label style="display: block; font-size: 0.78rem; font-weight: 600; color: var(--grey); margin-bottom: 8px; text-transform: uppercase;">Guests</label>
+                            <select style="width: 100%; padding: 12px 16px; border: 1px solid var(--light-grey); border-radius: var(--radius-sm); font-size: 0.9rem; font-family: 'Inter', sans-serif;">
+                                <option>1 Guest</option>
+                                <option selected>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label style="display: block; font-size: 0.78rem; font-weight: 600; color: var(--grey); margin-bottom: 8px; text-transform: uppercase;">Duration</label>
+                            <select style="width: 100%; padding: 12px 16px; border: 1px solid var(--light-grey); border-radius: var(--radius-sm); font-size: 0.9rem; font-family: 'Inter', sans-serif;">
+                                <option>3 Days</option>
+                                <option selected>5 Days</option>
+                                <option>7 Days</option>
+                                <option>10 Days</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button style="width: 100%; background: var(--ocean-blue); color: var(--white); padding: 16px; border-radius: 50px; border: none; font-weight: 700; font-size: 1rem; cursor: pointer; transition: var(--transition);">SEARCH AVAILABILITY</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo 2: Best Destinations Grid -->
+    <section style="padding: 120px 0; background: var(--white);">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag">Popular Destinations</div>
+                <h2>OUR BEST DESTINATIONS</h2>
+                <p>Explore the most popular travel destinations chosen by our clients</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;">
+                <div class="animate-on-scroll" style="position: relative; border-radius: var(--radius-lg); overflow: hidden; cursor: pointer; transition: var(--transition);" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="height: 320px; background: url('images/city-tours.jpg') center/cover no-repeat;"></div>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                        <h3 style="color: var(--white); font-size: 1.2rem; margin-bottom: 4px;">San Francisco</h3>
+                        <div style="color: var(--golden-yellow); font-size: 0.85rem;">From R8,500</div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll" style="position: relative; border-radius: var(--radius-lg); overflow: hidden; cursor: pointer; transition: var(--transition);" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="height: 320px; background: url('images/destination-europe.jpg') center/cover no-repeat;"></div>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                        <h3 style="color: var(--white); font-size: 1.2rem; margin-bottom: 4px;">Mediterranean</h3>
+                        <div style="color: var(--golden-yellow); font-size: 0.85rem;">From R15,200</div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll" style="position: relative; border-radius: var(--radius-lg); overflow: hidden; cursor: pointer; transition: var(--transition);" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="height: 320px; background: url('images/mountain-adventure.jpg') center/cover no-repeat;"></div>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                        <h3 style="color: var(--white); font-size: 1.2rem; margin-bottom: 4px;">Alaska</h3>
+                        <div style="color: var(--golden-yellow); font-size: 0.85rem;">From R18,900</div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll" style="position: relative; border-radius: var(--radius-lg); overflow: hidden; cursor: pointer; transition: var(--transition);" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="height: 320px; background: url('images/tropical-island.jpg') center/cover no-repeat;"></div>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                        <h3 style="color: var(--white); font-size: 1.2rem; margin-bottom: 4px;">Caribbean</h3>
+                        <div style="color: var(--golden-yellow); font-size: 0.85rem;">From R14,700</div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 48px;" class="animate-on-scroll">
+                <a href="portfolio.html" class="btn-primary">VIEW ALL DESTINATIONS <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo 3: Adventure Stats Section -->
+    <section style="padding: 120px 0; background: var(--light-grey);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                <div class="animate-on-scroll">
+                    <div style="position: relative;">
+                        <img src="images/wildlife-closeup.jpg" alt="Adventure Travel" style="width: 100%; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg);">
+                        <div style="position: absolute; top: 20px; left: 20px; background: var(--golden-yellow); padding: 16px 24px; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                            <div style="font-size: 2rem; font-weight: 900; color: var(--navy);">15+</div>
+                            <div style="font-size: 0.85rem; color: var(--navy); font-weight: 600;">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll">
+                    <div class="section-tag">Why Choose Us</div>
+                    <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--navy); margin-bottom: 20px;">WHERE EVERY JOURNEY BECOMES AN ADVENTURE</h2>
+                    <p style="font-size: 1.05rem; color: var(--grey); margin-bottom: 32px; line-height: 1.8;">We create travel websites that don't just showcase destinations — they inspire action and drive bookings.</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px;">
+                        <div>
+                            <div style="font-size: 2.5rem; font-weight: 900; color: var(--ocean-blue);">3,600+</div>
+                            <div style="font-size: 0.9rem; color: var(--grey);">Destinations</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2.5rem; font-weight: 900; color: var(--ocean-blue);">2,600+</div>
+                            <div style="font-size: 0.9rem; color: var(--grey);">Happy Travelers</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2.5rem; font-weight: 900; color: var(--ocean-blue);">5,300+</div>
+                            <div style="font-size: 0.9rem; color: var(--grey);">Tours Completed</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2.5rem; font-weight: 900; color: var(--ocean-blue);">150+</div>
+                            <div style="font-size: 0.9rem; color: var(--grey);">Partner Agencies</div>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn-primary">LEARN MORE ABOUT US <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo 4: Featured Tours Grid -->
+    <section style="padding: 120px 0; background: var(--white);">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag">Popular Tours</div>
+                <h2>SOMETHING AMAZING WAITING FOR YOU</h2>
+                <p>Discover our most popular tour packages loved by travelers worldwide</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+                <div class="animate-on-scroll" style="background: var(--white); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition); border: 1px solid rgba(0,0,0,0.05);" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='var(--shadow-lg)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)'">
+                    <div style="height: 240px; background: url('images/safari-sunset.jpg') center/cover no-repeat; position: relative;">
+                        <div style="position: absolute; top: 16px; right: 16px; background: var(--golden-yellow); color: var(--navy); padding: 6px 14px; border-radius: 50px; font-size: 0.75rem; font-weight: 700;">POPULAR</div>
+                    </div>
+                    <div style="padding: 24px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <span style="font-size: 0.82rem; color: var(--grey);"><i class="fas fa-map-marker-alt" style="color: var(--ocean-blue); margin-right: 4px;"></i> Tanzania</span>
+                            <span style="font-size: 0.82rem; color: var(--grey);"><i class="fas fa-clock" style="color: var(--ocean-blue); margin-right: 4px;"></i> 7 Days</span>
+                        </div>
+                        <h3 style="font-size: 1.15rem; color: var(--navy); margin-bottom: 12px;">Serengeti Wildlife Safari</h3>
+                        <div style="display: flex; align-items: center; margin-bottom: 16px;">
+                            <div style="color: var(--golden-yellow); font-size: 0.85rem;">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span style="margin-left: 8px; font-size: 0.82rem; color: var(--grey);">(48 reviews)</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid var(--light-grey);">
+                            <div>
+                                <div style="font-size: 1.5rem; font-weight: 900; color: var(--navy);">R24,500</div>
+                                <div style="font-size: 0.78rem; color: var(--grey);">per person</div>
+                            </div>
+                            <a href="contact.html" style="background: var(--ocean-blue); color: var(--white); padding: 10px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; text-decoration: none;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll" style="background: var(--white); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition); border: 1px solid rgba(0,0,0,0.05);" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='var(--shadow-lg)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)'">
+                    <div style="height: 240px; background: url('images/tropical-island.jpg') center/cover no-repeat; position: relative;">
+                        <div style="position: absolute; top: 16px; right: 16px; background: var(--golden-yellow); color: var(--navy); padding: 6px 14px; border-radius: 50px; font-size: 0.75rem; font-weight: 700;">BEST SELLER</div>
+                    </div>
+                    <div style="padding: 24px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <span style="font-size: 0.82rem; color: var(--grey);"><i class="fas fa-map-marker-alt" style="color: var(--ocean-blue); margin-right: 4px;"></i> Maldives</span>
+                            <span style="font-size: 0.82rem; color: var(--grey);"><i class="fas fa-clock" style="color: var(--ocean-blue); margin-right: 4px;"></i> 5 Days</span>
+                        </div>
+                        <h3 style="font-size: 1.15rem; color: var(--navy); margin-bottom: 12px;">Luxury Island Retreat</h3>
+                        <div style="display: flex; align-items: center; margin-bottom: 16px;">
+                            <div style="color: var(--golden-yellow); font-size: 0.85rem;">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span style="margin-left: 8px; font-size: 0.82rem; color: var(--grey);">(62 reviews)</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid var(--light-grey);">
+                            <div>
+                                <div style="font-size: 1.5rem; font-weight: 900; color: var(--navy);">R18,900</div>
+                                <div style="font-size: 0.78rem; color: var(--grey);">per person</div>
+                            </div>
+                            <a href="contact.html" style="background: var(--ocean-blue); color: var(--white); padding: 10px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; text-decoration: none;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll" style="background: var(--white); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition); border: 1px solid rgba(0,0,0,0.05);" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='var(--shadow-lg)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)'">
+                    <div style="height: 240px; background: url('images/adventure-travel.jpg') center/cover no-repeat; position: relative;">
+                        <div style="position: absolute; top: 16px; right: 16px; background: var(--golden-yellow); color: var(--navy); padding: 6px 14px; border-radius: 50px; font-size: 0.75rem; font-weight: 700;">NEW</div>
+                    </div>
+                    <div style="padding: 24px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <span style="font-size: 0.82rem; color: var(--grey);"><i class="fas fa-map-marker-alt" style="color: var(--ocean-blue); margin-right: 4px;"></i> New Zealand</span>
+                            <span style="font-size: 0.82rem; color: var(--grey);"><i class="fas fa-clock" style="color: var(--ocean-blue); margin-right: 4px;"></i> 10 Days</span>
+                        </div>
+                        <h3 style="font-size: 1.15rem; color: var(--navy); margin-bottom: 12px;">Alpine Adventure Tour</h3>
+                        <div style="display: flex; align-items: center; margin-bottom: 16px;">
+                            <div style="color: var(--golden-yellow); font-size: 0.85rem;">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span style="margin-left: 8px; font-size: 0.82rem; color: var(--grey);">(35 reviews)</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid var(--light-grey);">
+                            <div>
+                                <div style="font-size: 1.5rem; font-weight: 900; color: var(--navy);">R28,700</div>
+                                <div style="font-size: 0.78rem; color: var(--grey);">per person</div>
+                            </div>
+                            <a href="contact.html" style="background: var(--ocean-blue); color: var(--white); padding: 10px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; text-decoration: none;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 48px;" class="animate-on-scroll">
+                <a href="services.html" class="btn-secondary" style="border-color: var(--ocean-blue); color: var(--ocean-blue);">VIEW ALL TOURS <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo 5: Promotional Banner -->
+    <section style="padding: 80px 0; background: var(--navy); position: relative; overflow: hidden;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('images/hero-safari.jpg') center/cover no-repeat; opacity: 0.1;"></div>
+        <div class="container animate-on-scroll" style="position: relative; z-index: 2;">
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 60px; align-items: center;">
+                <div style="color: var(--white);">
+                    <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 16px;">LET'S DISCOVER THE ADVENTURE!</h2>
+                    <p style="font-size: 1.05rem; opacity: 0.85; line-height: 1.8;">Ready to take your travel business to the next level? Let's build a website that turns visitors into bookings.</p>
+                </div>
+                <div style="display: flex; gap: 16px; justify-content: flex-end;">
+                    <a href="contact.html" class="btn-primary">GET STARTED <i class="fas fa-arrow-right"></i></a>
+                    <a href="https://wa.me/27780650069?text=Hi%20Travello%2C%20I%27d%20like%20to%20discuss%20a%20travel%20website%20for%20my%20business." class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Testimonials -->
     <section class="testimonials-section">
         <div class="container">
