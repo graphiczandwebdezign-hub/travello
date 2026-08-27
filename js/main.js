@@ -440,6 +440,118 @@ function closeModal() {
     document.body.style.overflow = '';
 }
 
+// ===== DEMO DATE PICKER =====
+const demoDatePicker = document.getElementById('demoDatePicker');
+const demoCalendarPopup = document.getElementById('demoCalendarPopup');
+const demoCalDays = document.getElementById('demoCalDays');
+const demoCalMonthYear = document.getElementById('demoCalMonthYear');
+const demoDateDisplay = document.getElementById('demoDateDisplay');
+
+let demoSelectedDate = new Date(2027, 2, 15); // March 15, 2027
+let demoCurrentMonth = 2; // March (0-indexed)
+let demoCurrentYear = 2027;
+
+const demoMonthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const demoShortMonthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+// Toggle calendar popup
+demoDatePicker.addEventListener('click', (e) => {
+    e.stopPropagation();
+    demoCalendarPopup.style.display = demoCalendarPopup.style.display === 'none' ? 'block' : 'none';
+    if (demoCalendarPopup.style.display === 'block') {
+        renderDemoCalendar();
+    }
+});
+
+// Close calendar when clicking outside
+document.addEventListener('click', (e) => {
+    if (!demoDatePicker.contains(e.target)) {
+        demoCalendarPopup.style.display = 'none';
+    }
+});
+
+// Prevent calendar from closing when clicking inside it
+demoCalendarPopup.addEventListener('click', (e) => {
+    e.stopPropagation();
+});
+
+// Navigate months
+document.getElementById('demoCalPrev').addEventListener('click', () => {
+    demoCurrentMonth--;
+    if (demoCurrentMonth < 0) {
+        demoCurrentMonth = 11;
+        demoCurrentYear--;
+    }
+    renderDemoCalendar();
+});
+
+document.getElementById('demoCalNext').addEventListener('click', () => {
+    demoCurrentMonth++;
+    if (demoCurrentMonth > 11) {
+        demoCurrentMonth = 0;
+        demoCurrentYear++;
+    }
+    renderDemoCalendar();
+});
+
+// Render demo calendar
+function renderDemoCalendar() {
+    demoCalMonthYear.textContent = `${demoMonthNames[demoCurrentMonth]} ${demoCurrentYear}`;
+    demoCalDays.innerHTML = '';
+
+    const firstDay = new Date(demoCurrentYear, demoCurrentMonth, 1).getDay();
+    const daysInMonth = new Date(demoCurrentYear, demoCurrentMonth + 1, 0).getDate();
+    const startDay = firstDay === 0 ? 6 : firstDay - 1; // Adjust for Monday start
+
+    // Add empty cells for days before month starts
+    for (let i = 0; i < startDay; i++) {
+        const emptyCell = document.createElement('div');
+        emptyCell.style.cssText = 'text-align: center; padding: 8px; font-size: 0.85rem; color: transparent;';
+        demoCalDays.appendChild(emptyCell);
+    }
+
+    // Add day cells
+    for (let day = 1; day <= daysInMonth; day++) {
+        const dayCell = document.createElement('div');
+        const date = new Date(demoCurrentYear, demoCurrentMonth, day);
+        const isSelected = date.toDateString() === demoSelectedDate.toDateString();
+        const isPast = date < new Date();
+        
+        dayCell.textContent = day;
+        dayCell.style.cssText = `
+            text-align: center; 
+            padding: 8px; 
+            font-size: 0.85rem; 
+            cursor: ${isPast ? 'not-allowed' : 'pointer'}; 
+            border-radius: 50%;
+            transition: all 0.2s ease;
+            ${isPast ? 'color: #d1d5db;' : 'color: var(--charcoal);'}
+            ${isSelected ? 'background: var(--ocean-blue); color: white; font-weight: 700;' : ''}
+        `;
+
+        if (!isPast) {
+            dayCell.addEventListener('mouseenter', () => {
+                if (!isSelected) {
+                    dayCell.style.background = 'var(--pastel-blue)';
+                }
+            });
+            dayCell.addEventListener('mouseleave', () => {
+                if (!isSelected) {
+                    dayCell.style.background = 'transparent';
+                }
+            });
+            dayCell.addEventListener('click', () => {
+                demoSelectedDate = date;
+                demoDateDisplay.innerHTML = `<span>${day} ${demoShortMonthNames[demoCurrentMonth]} ${demoCurrentYear}</span><i class="fas fa-calendar" style="color: var(--ocean-blue); font-size: 0.85rem;"></i>`;
+                demoCalendarPopup.style.display = 'none';
+                renderDemoCalendar();
+            });
+        }
+
+        demoCalDays.appendChild(dayCell);
+    }
+}
+
 // ===== DEMO WIDGET =====
 let guestCount = 2;
 const guestCountEl = document.getElementById('guestCount');

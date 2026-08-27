@@ -186,9 +186,34 @@
                             <div style="font-size: 1.2rem; font-weight: 700; color: var(--navy); margin-bottom: 4px;">Kruger Safari Experience</div>
                             <div style="font-size: 0.82rem; color: var(--grey); margin-bottom: 24px;">3 Days / 2 Nights • Greater Kruger, South Africa</div>
                             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px;">
-                                <div style="background: var(--light-grey); border-radius: var(--radius-sm); padding: 14px 16px;">
+                                <div id="demoDatePicker" style="background: var(--light-grey); border-radius: var(--radius-sm); padding: 14px 16px; cursor: pointer; transition: all 0.3s ease; position: relative;">
                                     <label style="display: block; font-size: 0.68rem; text-transform: uppercase; color: var(--grey); font-weight: 600; margin-bottom: 6px;">Select Date</label>
-                                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem;">15 Mar 2027</div>
+                                    <div id="demoDateDisplay" style="font-weight: 700; color: var(--navy); font-size: 0.95rem; display: flex; align-items: center; justify-content: space-between;">
+                                        <span>15 Mar 2027</span>
+                                        <i class="fas fa-calendar" style="color: var(--ocean-blue); font-size: 0.85rem;"></i>
+                                    </div>
+                                    <!-- Calendar Popup -->
+                                    <div id="demoCalendarPopup" style="display: none; position: absolute; top: 100%; left: 0; margin-top: 8px; background: white; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.15); padding: 16px; z-index: 100; min-width: 280px;">
+                                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                                            <button id="demoCalPrev" style="background: none; border: none; cursor: pointer; color: var(--navy); font-size: 1.2rem; padding: 4px;">
+                                                <i class="fas fa-chevron-left"></i>
+                                            </button>
+                                            <div id="demoCalMonthYear" style="font-weight: 700; color: var(--navy); font-size: 0.95rem;">March 2027</div>
+                                            <button id="demoCalNext" style="background: none; border: none; cursor: pointer; color: var(--navy); font-size: 1.2rem; padding: 4px;">
+                                                <i class="fas fa-chevron-right"></i>
+                                            </button>
+                                        </div>
+                                        <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-bottom: 8px;">
+                                            <div style="text-align: center; font-size: 0.65rem; font-weight: 600; color: var(--grey); padding: 4px;">Mo</div>
+                                            <div style="text-align: center; font-size: 0.65rem; font-weight: 600; color: var(--grey); padding: 4px;">Tu</div>
+                                            <div style="text-align: center; font-size: 0.65rem; font-weight: 600; color: var(--grey); padding: 4px;">We</div>
+                                            <div style="text-align: center; font-size: 0.65rem; font-weight: 600; color: var(--grey); padding: 4px;">Th</div>
+                                            <div style="text-align: center; font-size: 0.65rem; font-weight: 600; color: var(--grey); padding: 4px;">Fr</div>
+                                            <div style="text-align: center; font-size: 0.65rem; font-weight: 600; color: var(--grey); padding: 4px;">Sa</div>
+                                            <div style="text-align: center; font-size: 0.65rem; font-weight: 600; color: var(--grey); padding: 4px;">Su</div>
+                                        </div>
+                                        <div id="demoCalDays" style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px;"></div>
+                                    </div>
                                 </div>
                                 <div style="background: var(--light-grey); border-radius: var(--radius-sm); padding: 14px 16px;">
                                     <label style="display: block; font-size: 0.68rem; text-transform: uppercase; color: var(--grey); font-weight: 600; margin-bottom: 6px;">Guests</label>

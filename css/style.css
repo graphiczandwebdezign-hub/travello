@@ -2606,6 +2606,33 @@ textarea.form-input {
     }
 }
 
+/* Demo Date Picker Hover Effect */
+#demoDatePicker:hover {
+    background: var(--pastel-blue) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#demoDatePicker:hover #demoDateDisplay {
+    color: var(--ocean-blue);
+}
+
+/* Demo Calendar Popup Animation */
+#demoCalendarPopup {
+    animation: calendarFadeIn 0.2s ease-out;
+}
+
+@keyframes calendarFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 @media (max-width: 1024px) {
     .trust-grid {
         grid-template-columns: repeat(2, 1fr);
